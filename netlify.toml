@@ -1,0 +1,6 @@
+# Static site: the portfolio is a single self-contained HTML file with no
+# dependencies or framework. The build copies it into a clean publish folder
+# as index.html so it is served at the site root.
+[build]
+  command = 'mkdir -p dist && cp "kunal-bhoi-portfolio (2).html" dist/index.html'
+  publish = "dist"
